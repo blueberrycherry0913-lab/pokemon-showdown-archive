@@ -5413,11 +5413,11 @@ export const Abilities: import('../sim/dex-abilities').AbilityDataTable = {
 	steamengine: {
 		onDamagingHit(damage, target, source, move) {
 			if (['Water', 'Fire'].includes(move.type)) {
-				this.boost({ spe: 3 });
+				this.boost({ spe: 2 });
 			}
 		},
 		flags: {},
-		shortDesc: "Raises Speed by +3 stages when hit by a Fire- or Water-type move.",
+		shortDesc: "Raises Speed by +2 stages when hit by a Fire- or Water-type move.",
 		origin: 'Nerfed',
 		name: "Steam Engine",
 		rating: 2,
